@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KS Elite Hoops Training</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth;}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#0d0d0d;
+color:white;
+}
+
+nav{
+position:fixed;
+width:100%;
+top:0;
+background:rgba(0,0,0,0.85);
+padding:15px;
+display:flex;
+justify-content:center;
+gap:25px;
+z-index:1000;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:500;
+}
+
+.hero{
+height:100vh;
+background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.9)),
+url('https://images.unsplash.com/photo-1546519638-68e109acd27d');
+background-size:cover;
+background-position:center;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:3.5rem;
+font-weight:800;
+}
+
+.hero p{
+margin-top:10px;
+font-size:1.3rem;
+}
+
+.btn{
+margin-top:20px;
+padding:14px 35px;
+background:#ff7a00;
+border:none;
+border-radius:30px;
+color:white;
+font-weight:600;
+cursor:pointer;
+transition:0.3s;
+text-decoration:none;
+display:inline-block;
+}
+
+.btn:hover{
+background:#ff9500;
+transform:scale(1.05);
+}
+
+section{
+padding:90px 20px;
+max-width:1100px;
+margin:auto;
+}
+
+h2{
+text-align:center;
+color:#ff7a00;
+margin-bottom:25px;
+font-size:2rem;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:#1a1a1a;
+padding:25px;
+border-radius:15px;
+text-align:center;
+}
+
+.gallery img{
+width:100%;
+border-radius:15px;
+transition:0.3s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:black;
+margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#about">About</a>
+<a href="#details">Details</a>
+<a href="#venue">Venue</a>
+<a href="#usp">Why Attend</a>
+<a href="#gallery">Gallery</a>
+<a href="#video">Video</a>
+<a href="#marketing">Contact</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+<h1>KS ELITE HOOPS TRAINING</h1>
+<p>Elite Fitness & Skills Camp</p>
+<p>Train harder. Get better. Stand out.</p>
+<a href="https://forms.gle/YbqmBQASiQFyTFBF9" class="btn">Register Now</a>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+<h2>About</h2>
+<p style="text-align:center;">
+KS Elite Hoops Training is a basketball and fitness camp designed to help athletes improve skills, confidence, and performance in a competitive environment.
+</p>
+</section>
+
+<!-- DETAILS -->
+<section id="details">
+<h2>Event Details</h2>
+<div class="grid">
+<div class="card">📅 May 6, 2026</div>
+<div class="card">⏰ 5:00 PM - 8:00 PM</div>
+<div class="card">📍 Warner Robins High School</div>
+<div class="card">💲 $20 Entry</div>
+</div>
+</section>
+
+<!-- VENUE -->
+<section id="venue">
+<h2>Venue & Logistics</h2>
+<div class="card" style="text-align:left;">
+<p><strong>Address:</strong> Warner Robins High School, GA</p>
+<p><strong>Parking:</strong> Free parking available in front of the gym</p>
+<p><strong>ADA Access:</strong> Fully accessible facility with ramps and seating</p>
+<p><strong>Hygiene:</strong> Equipment is cleaned before and after training sessions</p>
+<p><strong>Why this venue?</strong> This location provides a full basketball court and safe competitive training environment for athletes.</p>
+</div>
+</section>
+
+<!-- WHY ATTEND -->
+<section id="usp">
+<h2>Why Attend?</h2>
+<div class="grid">
+<div class="card">🏀 Skill Development</div>
+<div class="card">💪 Strength Training</div>
+<div class="card">🔥 Competitive Drills</div>
+<div class="card">🎯 Confidence Building</div>
+</div>
+
+<p style="text-align:center; margin-top:20px;">
+This camp helps athletes improve real game performance through structured training and competition.
+</p>
+</section>
+
+<!-- GALLERY (RESTORED) -->
+<section id="gallery">
+<h2>Training Gallery</h2>
+
+<div class="grid gallery">
+<img src="https://images.unsplash.com/photo-1504450758481-7338eba7524a">
+<img src="https://images.unsplash.com/photo-1519861531473-9200262188bf">
+<img src="https://images.unsplash.com/photo-1521412644187-c49fa049e84d">
+<img src="https://images.unsplash.com/photo-1521412644187-c49fa049e84d">
+</div>
+
+</section>
+
+<!-- VIDEO -->
+<section id="video">
+<h2>Event Video</h2>
+
+<div style="text-align:center;">
+<iframe width="100%" height="400"
+src="https://www.youtube.com/embed/N_XMXlQ-Mmw"
+frameborder="0"
+allowfullscreen
+style="border-radius:15px;">
+</iframe>
+</div>
+
+<p style="text-align:center; margin-top:15px;">
+This is the video that explains and promotes the KS Elite Hoops Training event, including what participants will experience, the training style, and the overall purpose of the camp.
+</p>
+
+</section>
+
+<!-- MARKETING -->
+<section id="marketing">
+<h2>Marketing & Contact</h2>
+<div class="grid">
+<div class="card">📱 Instagram: @KSEliteHoops</div>
+<div class="card">📘 Facebook: KS Elite Hoops</div>
+<div class="card">📧 KSelite@gmail.com</div>
+</div>
+</section>
+
+<!-- SPONSORS -->
+<section>
+<h2>Sponsors</h2>
+<div class="grid">
+<div class="card">KS Elite Hoops Training</div>
+<div class="card">Local Fitness Community</div>
+<div class="card">Youth Sports Supporters</div>
+</div>
+</section>
+
+<!-- QR CODE -->
+<section>
+<h2>Scan to Register</h2>
+<div style="text-align:center;">
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://forms.gle/YbqmBQASiQFyTFBF9">
+</div>
+</section>
+
+<!-- REGISTER -->
+<section>
+<h2>Register Now</h2>
+<div style="text-align:center;">
+<a href="https://forms.gle/YbqmBQASiQFyTFBF9" class="btn">Sign Up Here</a>
+</div>
+</section>
+
+<!-- WAIVER -->
+<section>
+<h2>Waiver</h2>
+<div class="card" style="text-align:left;">
+<p>Participants acknowledge risk of physical activity including injury. KS Elite Hoops is not responsible for injuries during participation.</p>
+<p>By registering, participants agree to follow instructions and confirm they are physically able to participate.</p>
+</div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section>
+<h2>Testimonials</h2>
+<div class="grid">
+<div class="card">“Great training and energy!” – Athlete</div>
+<div class="card">“Helped me improve fast!” – Participant</div>
+<div class="card">Instructor: I’Kaila Slaughter</div>
+</div>
+</section>
+
+<footer>
+<p>© 2026 KS Elite Hoops Training | I’Kaila Slaughter</p>
+</footer>
+
+</body>
+</html>
